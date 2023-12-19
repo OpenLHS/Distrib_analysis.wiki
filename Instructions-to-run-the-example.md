@@ -29,5 +29,5 @@ There are many ways to run R code. The proposed instructions here are focusing o
 
 8) The result file ("CoordNode_results_distributed_lin_reg.csv") will be created. You can open it to see the results.
 
-_License: https://creativecommons.org/licenses/by-nc-sa/4.0/**_**_
-_Copyright : GRIIS / Université de Sherbrooke_
+_License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+_Copyright : GRIIS / Université de Sherbrooke
