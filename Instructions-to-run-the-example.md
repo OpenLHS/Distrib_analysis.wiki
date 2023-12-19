@@ -1,10 +1,10 @@
 There are many ways to run R code. The proposed instructions here are focusing on using a graphical interface
 
-## # ::::::INSTALLING R, R STUDIO, AND THE EXEMPLE ::::::
+## ::::::INSTALLING R, R STUDIO, AND THE EXEMPLE ::::::
 1. : Go to the page : https://posit.co/download/rstudio-desktop/ and follow the instructions for your operating system
 2. : Unpack the example files on one of your drives, you should end up with a folder containg two folders : a) "Centralised_inference" and b) "Distributed_inference"
 
-## # ::::::EXECUTING THE CENTRALISED CODE::::::
+## ::::::EXECUTING THE CENTRALISED CODE::::::
 *** Make sure R studio is not currently running and close it if it is.
 1) Navigate to the folder "Centralised_inference"
 
@@ -12,7 +12,7 @@ There are many ways to run R code. The proposed instructions here are focusing o
 3) Select all the code and click "run"
 4) The result file ("PoolingOrg_results_centralised_lin_reg.csv") will be created. You can open it to see the results.
 
-## # ::::::EXECUTING THE DISTRIBUTED CODE::::::
+## ::::::EXECUTING THE DISTRIBUTED CODE::::::
 *** Make sure R studio is not currently running and close it if it is.
 1) Navigate to the folder "Distributed_inference"
 
