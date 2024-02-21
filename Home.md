@@ -1,9 +1,9 @@
 There are many ways to run R code. The proposed instructions here are focusing on using a graphical interface
 
-:::::: INSTALLING R and R STUDIO ::::::
+## :::::: INSTALLING R and R STUDIO ::::::
 1) Go to the page : https://posit.co/download/rstudio-desktop/ and follow the instructions for your operating system
 
-:::::: INSTALLING THE REQUIRED PACKAGES ::::::
+## :::::: INSTALLING THE REQUIRED PACKAGES ::::::
 : The example requires the use of two packages not present in the base installation :
 - KS : https://cran.r-project.org/package=ks https://cran.r-project.org/web/packages/ks/ks.pdf
 - this.path : https://cran.r-project.org/package=this.path https://cran.r-project.org/web/packages/this.path/this.path.pdf
@@ -13,11 +13,11 @@ There are many ways to run R code. The proposed instructions here are focusing o
 1) If you work in an isolated environment, you might need to download them manually at the adress above and install them for your RStudio instance
 : While describing the process here is out of scope, a web search will yield resources like https://riptutorial.com/r/example/5556/install-package-from-local-source that can be helpful.
 
-:::::: INSTALLING THE EXAMPLE ::::::
+##:::::: INSTALLING THE EXAMPLE ::::::
 1) Unpack the example files on one of your drives
 : You should end up with a folder containg two folders : a) "Centralised_inference" and b) "Distributed_inference"
 
-:::::: EXECUTING THE CENTRALISED CODE ::::::
+##:::::: EXECUTING THE CENTRALISED CODE ::::::
 *** Make sure R studio is not currently running and close it if it is.
 1) Navigate to the folder "Centralised_inference"
 
@@ -25,7 +25,7 @@ There are many ways to run R code. The proposed instructions here are focusing o
 3) Select all the code and click "run"
 4) The result file ("PoolingOrg_results_centralised_lin_reg.csv") will be created. You can open it to see the results.
 
-:::::: EXECUTING THE DISTRIBUTED CODE ::::::
+##:::::: EXECUTING THE DISTRIBUTED CODE ::::::
 *** Make sure R studio is not currently running and close it if it is.
 1) Navigate to the folder "Distributed_inference"
 
@@ -42,8 +42,5 @@ There are many ways to run R code. The proposed instructions here are focusing o
 
 8) The result file ("CoordNode_results_distributed_lin_reg.csv") will be created. You can open it to see the results.
 
-:::::: ALTERNATIVE EXAMPLE ::::::
+##:::::: ALTERNATIVE EXAMPLE ::::::
 1) To try with a more "realistic" example, you can use the data files contained in the folder "Newborn_test_data", copy them in the appropriate folders (overwriting the existing ones) and then follow the instructions above.
-
-## License: https://creativecommons.org/licenses/by-nc-sa/4.0/
-## Copyright : GRIIS / Université de Sherbrooke
