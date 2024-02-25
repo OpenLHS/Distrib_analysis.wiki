@@ -13,7 +13,7 @@ The examples will be easier to explore and adapt/change if the package "this.pat
 
 R should prompt you to download the packages automatically
 
-1) If you work in an isolated environment, you might need to download them manually at the adress above and install them for your RStudio instance
+- If you work in an isolated environment, you might need to download them manually at the adress above and install them for your RStudio instance
 : While describing the process here is out of scope, a web search will yield resources like https://riptutorial.com/r/example/5556/install-package-from-local-source that can be helpful.
 
 ## :::::: INSTALLING THE EXAMPLE ::::::
