@@ -1,9 +1,9 @@
 There are many ways to run R code. The proposed instructions here are focusing on using a graphical interface
 
-:::::: INSTALLING R and R STUDIO ::::::
+## :::::: INSTALLING R and R STUDIO ::::::
 1) Go to the page : https://posit.co/download/rstudio-desktop/ and follow the instructions for your operating system
 
-:::::: INSTALLING THE REQUIRED PACKAGES ::::::
+## :::::: INSTALLING THE REQUIRED PACKAGES ::::::
 : The examples require the use a package not present in the base installation :
 - KS : https://cran.r-project.org/package=ks https://cran.r-project.org/web/packages/ks/ks.pdf
 
@@ -16,11 +16,11 @@ There are many ways to run R code. The proposed instructions here are focusing o
 1) If you work in an isolated environment, you might need to download them manually at the adress above and install them for your RStudio instance
 : While describing the process here is out of scope, a web search will yield resources like https://riptutorial.com/r/example/5556/install-package-from-local-source that can be helpful.
 
-:::::: INSTALLING THE EXAMPLE ::::::
+## :::::: INSTALLING THE EXAMPLE ::::::
 1) Unpack one of the example folders on one of your drives
 : In it, you should find two folders : a) "pooled" and b) "distributed"
 
-:::::: EXECUTING THE CENTRALISED CODE ::::::
+## :::::: EXECUTING THE CENTRALISED CODE ::::::
 *** Make sure R studio is not currently running and close it if it is.
 1) Navigate to the folder "pooled"
 
@@ -28,7 +28,7 @@ There are many ways to run R code. The proposed instructions here are focusing o
 3) Select all the code and click "run"
 4) The result file ("PoolingOrg_results_centralised_lin_reg.csv") will be created. You can open it to see the results.
 
-:::::: EXECUTING THE DISTRIBUTED CODE ::::::
+## :::::: EXECUTING THE DISTRIBUTED CODE ::::::
 *** Make sure R studio is not currently running and close it if it is.
 1) Navigate to the folder "distributed"
 
