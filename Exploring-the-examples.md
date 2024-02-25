@@ -4,14 +4,14 @@ There are many ways to run R code. The proposed instructions here are focusing o
 1) Go to the page : https://posit.co/download/rstudio-desktop/ and follow the instructions for your operating system
 
 ## :::::: INSTALLING THE REQUIRED PACKAGES ::::::
-: The examples require the use a package not present in the base installation :
+The examples require the use a package not present in the base installation :
 - KS : https://cran.r-project.org/package=ks https://cran.r-project.org/web/packages/ks/ks.pdf
 
-: The examples will be easier to explore and adapt/change if the package "this.path" is also available.
+The examples will be easier to explore and adapt/change if the package "this.path" is also available.
 - this.path : https://cran.r-project.org/package=this.path https://cran.r-project.org/web/packages/this.path/this.path.pdf
 - Yet this is NOT required and you can safely ignore any warning about this is if you want to use the examples "as-is".
 
-: R should prompt you to download the packages automatically
+R should prompt you to download the packages automatically
 
 1) If you work in an isolated environment, you might need to download them manually at the adress above and install them for your RStudio instance
 : While describing the process here is out of scope, a web search will yield resources like https://riptutorial.com/r/example/5556/install-package-from-local-source that can be helpful.
