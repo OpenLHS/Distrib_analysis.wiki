@@ -1,5 +1,3 @@
-# Repository structure
-
 1. The core scientific journal article is in the root directory 2023.12.21.23300389v1.full.pdf
 - This describes the background of the work and presents a survey of the litterature pertinent to this domain as of December 2023
 
